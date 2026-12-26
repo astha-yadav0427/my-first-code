@@ -9,3 +9,15 @@ print("Have a wonderful day! 💗")
 
 
 
+Digital Diary
+
+print("\n📖 WELCOME TO MY DIGITAL DIARY")
+print("==============================")
+
+name = input("Astha: ")
+
+print("Welcome", name, "💗")
+print("My personal diary is ready!")
+
+
+
