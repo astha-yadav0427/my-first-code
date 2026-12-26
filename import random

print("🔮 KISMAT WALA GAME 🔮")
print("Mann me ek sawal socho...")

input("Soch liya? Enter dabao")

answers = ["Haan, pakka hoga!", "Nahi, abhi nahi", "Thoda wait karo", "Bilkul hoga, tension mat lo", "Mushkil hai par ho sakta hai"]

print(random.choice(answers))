@@ -1,0 +1,9 @@
+
+print("🔮 KISMAT WALA GAME 🔮")
+print("Mann me ek sawal socho...")
+
+input("Soch liya? Enter dabao")
+
+answers = ["Haan, pakka hoga!", "Nahi, abhi nahi", "Thoda wait karo", "Bilkul hoga, tension mat lo", "Mushkil hai par ho sakta hai"]
+
+print(random.choice(answers))
