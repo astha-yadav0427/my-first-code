@@ -8,16 +8,20 @@ print("Keep smiling and shining ✨")
 print("Have a wonderful day! 💗")
 
 
-
-Digital Diary
-
-print("\n📖 WELCOME TO MY DIGITAL DIARY")
-print("==============================")
-
 name = input("Astha: ")
+age = int(input("19: "))
 
-print("Welcome", name, "💗")
-print("My personal diary is ready!")
+print("\n🎉 HAPPY BIRTHDAY", name, "🎂")
+print("Your age is:", age)
+
+if age < 19:
+    print("Keep learning and enjoy your life! 🌸")
+elif age < 25:
+    print("Dream big and achieve your goals! ✨")
+else:
+    print("Wishing you success and happiness! 💗")
+
+print("\n🎁 Have a wonderful birthday!")
 
 
 
