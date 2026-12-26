@@ -12,3 +12,6 @@ print("--------------------------")
 
 print("One day, I will make my dreams come true!")
 print("NEVER GIVE UP! ❤️")
+
+favorite_subject = "Biology"
+print("My Favourite Subject:",favorite_subject)
