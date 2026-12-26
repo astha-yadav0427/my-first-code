@@ -1,5 +1,5 @@
 name = "Astha"
 hobby = "Coding"
 
-print("My name is", Astha)
-print("My hobby is", coding)
+print("My name is", name)
+print("My hobby is", hobby)
