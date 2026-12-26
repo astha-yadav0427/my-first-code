@@ -9,12 +9,12 @@ print("Have a wonderful day! 💗")
 
 
 name = input("Astha: ")
-age = int(input("19: "))
+age = int(input("18: "))
 
 print("\n🎉 HAPPY BIRTHDAY", name, "🎂")
 print("Your age is:", age)
 
-if age < 19:
+if age < 18:
     print("Keep learning and enjoy your life! 🌸")
 elif age < 25:
     print("Dream big and achieve your goals! ✨")
