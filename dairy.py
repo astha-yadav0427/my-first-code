@@ -56,7 +56,7 @@ if choice == "1":
     print("Thoughts:", thought)
 
 elif choice == "2":
-    print("Your diary is empty.)
+    
 
 elif choice == "6":
     print("Goodbye! See you again.")
