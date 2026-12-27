@@ -18,9 +18,30 @@ print("4. Edit Entry")
 print("5. Delete Entry")
 print("6. Exit")
 
+
+
+
 print()
 choice = input("Choose your option: ")
 
-print("You selected:", choice)
+if choice == "1":
+    print("\n--- NEW DIARY ENTRY ---")
+
+    title = input("Enter diary title: ")
+    thought = input("Write your thoughts: ")
+
+    print("\nYour entry created successfully!")
+    print("Title:", title)
+    print("Thoughts:", thought)
+
+elif choice == "2":
+    print("Your diary is empty.")
+
+elif choice == "6":
+    print("Goodbye! See you again.")
+
+else:
+    print("This feature is coming soon!")
+
 
 
