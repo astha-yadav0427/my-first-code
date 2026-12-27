@@ -46,3 +46,25 @@ else:
 
 
 
+    try:
+        with open("diary_entries.json", "r") as file:
+            entries = json.load(file)
+    except (FileNotFoundError, json.JSONDecodeError):
+        entries = []
+
+    new_entry = {
+        "date": datetime.datetime.now().strftime("%d-%m-%Y %H:%M"),
+        "title": title,
+        "thoughts": thought
+    }
+
+    entries.append(new_entry)
+
+    with open("diary_entries.json", "w") as file:
+        json.dump(entries, file, indent=4)
+
+    print("Entry saved successfully!")
+
+
+
+
