@@ -56,6 +56,26 @@ if choice == "1":
     print("Thoughts:", thought)
 
 elif choice == "2":
+
+    try:
+        with open("diary_entries.json", "r") as file:
+            entries = json.load(file)
+
+        if entries:
+            print("\n--- MY DIARY ENTRIES ---")
+
+            for entry in entries:
+                print("\nDate:", entry["date"])
+                print("Title:", entry["title"])
+                print("Thoughts:", entry["thoughts"])
+                print("-" * 30)
+
+        else:
+            print("Your diary is empty.")
+
+    except FileNotFoundError:
+        print("No diary entries found.")
+
     
 
 elif choice == "6":
